@@ -1,4 +1,4 @@
-# ⚖️ LegalGuide — Map based legal advice agency finder ..
+# ⚖️ LegalGuide — Map based legal advice agency finder
 
 [![CI/CD](https://github.com/amirdaGankhuyag/legal-guide/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/amirdaGankhuyag/legal-guide/actions/workflows/ci-cd.yml)
 
